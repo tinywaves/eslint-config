@@ -26,7 +26,6 @@ export function unicorn(options: IUnicornConfigsOptions = {}): LinterConfig[] {
         'unicorn/consistent-empty-array-spread': 'error',
         'unicorn/error-message': 'error',
         'unicorn/escape-case': 'error',
-        'unicorn/no-hex-escape': 'error',
         'unicorn/new-for-builtins': 'error',
         'unicorn/no-instanceof-builtins': 'error',
         'unicorn/no-new-array': 'error',

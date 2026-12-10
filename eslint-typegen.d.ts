@@ -1244,696 +1244,696 @@ export interface RuleOptions {
   '@stylistic/yield-star-spacing'?: Linter.RuleEntry<StylisticYieldStarSpacing>
   /**
    * Require that function overload signatures be consecutive
-   * @see https://typescript-eslint.io/rules/adjacent-overload-signatures
+   * @see https://typescript-eslint.io/rules/adjacent-overload-signatures/
    */
   '@typescript-eslint/adjacent-overload-signatures'?: Linter.RuleEntry<TypescriptEslintAdjacentOverloadSignatures>
   /**
    * Require consistently using either `T[]` or `Array<T>` for arrays
-   * @see https://typescript-eslint.io/rules/array-type
+   * @see https://typescript-eslint.io/rules/array-type/
    */
   '@typescript-eslint/array-type'?: Linter.RuleEntry<TypescriptEslintArrayType>
   /**
    * Disallow awaiting a value that is not a Thenable
-   * @see https://typescript-eslint.io/rules/await-thenable
+   * @see https://typescript-eslint.io/rules/await-thenable/
    */
   '@typescript-eslint/await-thenable'?: Linter.RuleEntry<TypescriptEslintAwaitThenable>
   /**
    * Disallow `@ts-<directive>` comments or require descriptions after directives
-   * @see https://typescript-eslint.io/rules/ban-ts-comment
+   * @see https://typescript-eslint.io/rules/ban-ts-comment/
    */
   '@typescript-eslint/ban-ts-comment'?: Linter.RuleEntry<TypescriptEslintBanTsComment>
   /**
    * Disallow `// tslint:<rule-flag>` comments
-   * @see https://typescript-eslint.io/rules/ban-tslint-comment
+   * @see https://typescript-eslint.io/rules/ban-tslint-comment/
    */
   '@typescript-eslint/ban-tslint-comment'?: Linter.RuleEntry<[]>
   /**
    * Enforce that literals on classes are exposed in a consistent style
-   * @see https://typescript-eslint.io/rules/class-literal-property-style
+   * @see https://typescript-eslint.io/rules/class-literal-property-style/
    */
   '@typescript-eslint/class-literal-property-style'?: Linter.RuleEntry<TypescriptEslintClassLiteralPropertyStyle>
   /**
    * Enforce that class methods utilize `this`
-   * @see https://typescript-eslint.io/rules/class-methods-use-this
+   * @see https://typescript-eslint.io/rules/class-methods-use-this/
    */
   '@typescript-eslint/class-methods-use-this'?: Linter.RuleEntry<TypescriptEslintClassMethodsUseThis>
   /**
    * Enforce specifying generic type arguments on type annotation or constructor name of a constructor call
-   * @see https://typescript-eslint.io/rules/consistent-generic-constructors
+   * @see https://typescript-eslint.io/rules/consistent-generic-constructors/
    */
   '@typescript-eslint/consistent-generic-constructors'?: Linter.RuleEntry<TypescriptEslintConsistentGenericConstructors>
   /**
    * Require or disallow the `Record` type
-   * @see https://typescript-eslint.io/rules/consistent-indexed-object-style
+   * @see https://typescript-eslint.io/rules/consistent-indexed-object-style/
    */
   '@typescript-eslint/consistent-indexed-object-style'?: Linter.RuleEntry<TypescriptEslintConsistentIndexedObjectStyle>
   /**
    * Require `return` statements to either always or never specify values
-   * @see https://typescript-eslint.io/rules/consistent-return
+   * @see https://typescript-eslint.io/rules/consistent-return/
    */
   '@typescript-eslint/consistent-return'?: Linter.RuleEntry<TypescriptEslintConsistentReturn>
   /**
    * Enforce consistent usage of type assertions
-   * @see https://typescript-eslint.io/rules/consistent-type-assertions
+   * @see https://typescript-eslint.io/rules/consistent-type-assertions/
    */
   '@typescript-eslint/consistent-type-assertions'?: Linter.RuleEntry<TypescriptEslintConsistentTypeAssertions>
   /**
    * Enforce type definitions to consistently use either `interface` or `type`
-   * @see https://typescript-eslint.io/rules/consistent-type-definitions
+   * @see https://typescript-eslint.io/rules/consistent-type-definitions/
    */
   '@typescript-eslint/consistent-type-definitions'?: Linter.RuleEntry<TypescriptEslintConsistentTypeDefinitions>
   /**
    * Enforce consistent usage of type exports
-   * @see https://typescript-eslint.io/rules/consistent-type-exports
+   * @see https://typescript-eslint.io/rules/consistent-type-exports/
    */
   '@typescript-eslint/consistent-type-exports'?: Linter.RuleEntry<TypescriptEslintConsistentTypeExports>
   /**
    * Enforce consistent usage of type imports
-   * @see https://typescript-eslint.io/rules/consistent-type-imports
+   * @see https://typescript-eslint.io/rules/consistent-type-imports/
    */
   '@typescript-eslint/consistent-type-imports'?: Linter.RuleEntry<TypescriptEslintConsistentTypeImports>
   /**
    * Enforce default parameters to be last
-   * @see https://typescript-eslint.io/rules/default-param-last
+   * @see https://typescript-eslint.io/rules/default-param-last/
    */
   '@typescript-eslint/default-param-last'?: Linter.RuleEntry<[]>
   /**
    * Enforce dot notation whenever possible
-   * @see https://typescript-eslint.io/rules/dot-notation
+   * @see https://typescript-eslint.io/rules/dot-notation/
    */
   '@typescript-eslint/dot-notation'?: Linter.RuleEntry<TypescriptEslintDotNotation>
   /**
    * Require explicit return types on functions and class methods
-   * @see https://typescript-eslint.io/rules/explicit-function-return-type
+   * @see https://typescript-eslint.io/rules/explicit-function-return-type/
    */
   '@typescript-eslint/explicit-function-return-type'?: Linter.RuleEntry<TypescriptEslintExplicitFunctionReturnType>
   /**
    * Require explicit accessibility modifiers on class properties and methods
-   * @see https://typescript-eslint.io/rules/explicit-member-accessibility
+   * @see https://typescript-eslint.io/rules/explicit-member-accessibility/
    */
   '@typescript-eslint/explicit-member-accessibility'?: Linter.RuleEntry<TypescriptEslintExplicitMemberAccessibility>
   /**
    * Require explicit return and argument types on exported functions' and classes' public class methods
-   * @see https://typescript-eslint.io/rules/explicit-module-boundary-types
+   * @see https://typescript-eslint.io/rules/explicit-module-boundary-types/
    */
   '@typescript-eslint/explicit-module-boundary-types'?: Linter.RuleEntry<TypescriptEslintExplicitModuleBoundaryTypes>
   /**
    * Require or disallow initialization in variable declarations
-   * @see https://typescript-eslint.io/rules/init-declarations
+   * @see https://typescript-eslint.io/rules/init-declarations/
    */
   '@typescript-eslint/init-declarations'?: Linter.RuleEntry<TypescriptEslintInitDeclarations>
   /**
    * Enforce a maximum number of parameters in function definitions
-   * @see https://typescript-eslint.io/rules/max-params
+   * @see https://typescript-eslint.io/rules/max-params/
    */
   '@typescript-eslint/max-params'?: Linter.RuleEntry<TypescriptEslintMaxParams>
   /**
    * Require a consistent member declaration order
-   * @see https://typescript-eslint.io/rules/member-ordering
+   * @see https://typescript-eslint.io/rules/member-ordering/
    */
   '@typescript-eslint/member-ordering'?: Linter.RuleEntry<TypescriptEslintMemberOrdering>
   /**
    * Enforce using a particular method signature syntax
-   * @see https://typescript-eslint.io/rules/method-signature-style
+   * @see https://typescript-eslint.io/rules/method-signature-style/
    */
   '@typescript-eslint/method-signature-style'?: Linter.RuleEntry<TypescriptEslintMethodSignatureStyle>
   /**
    * Enforce naming conventions for everything across a codebase
-   * @see https://typescript-eslint.io/rules/naming-convention
+   * @see https://typescript-eslint.io/rules/naming-convention/
    */
   '@typescript-eslint/naming-convention'?: Linter.RuleEntry<TypescriptEslintNamingConvention>
   /**
    * Disallow generic `Array` constructors
-   * @see https://typescript-eslint.io/rules/no-array-constructor
+   * @see https://typescript-eslint.io/rules/no-array-constructor/
    */
   '@typescript-eslint/no-array-constructor'?: Linter.RuleEntry<[]>
   /**
    * Disallow using the `delete` operator on array values
-   * @see https://typescript-eslint.io/rules/no-array-delete
+   * @see https://typescript-eslint.io/rules/no-array-delete/
    */
   '@typescript-eslint/no-array-delete'?: Linter.RuleEntry<[]>
   /**
    * Require `.toString()` and `.toLocaleString()` to only be called on objects which provide useful information when stringified
-   * @see https://typescript-eslint.io/rules/no-base-to-string
+   * @see https://typescript-eslint.io/rules/no-base-to-string/
    */
   '@typescript-eslint/no-base-to-string'?: Linter.RuleEntry<TypescriptEslintNoBaseToString>
   /**
    * Disallow non-null assertion in locations that may be confusing
-   * @see https://typescript-eslint.io/rules/no-confusing-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-confusing-non-null-assertion/
    */
   '@typescript-eslint/no-confusing-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Require expressions of type void to appear in statement position
-   * @see https://typescript-eslint.io/rules/no-confusing-void-expression
+   * @see https://typescript-eslint.io/rules/no-confusing-void-expression/
    */
   '@typescript-eslint/no-confusing-void-expression'?: Linter.RuleEntry<TypescriptEslintNoConfusingVoidExpression>
   /**
    * Disallow using code marked as `@deprecated`
-   * @see https://typescript-eslint.io/rules/no-deprecated
+   * @see https://typescript-eslint.io/rules/no-deprecated/
    */
   '@typescript-eslint/no-deprecated'?: Linter.RuleEntry<TypescriptEslintNoDeprecated>
   /**
    * Disallow duplicate class members
-   * @see https://typescript-eslint.io/rules/no-dupe-class-members
+   * @see https://typescript-eslint.io/rules/no-dupe-class-members/
    */
   '@typescript-eslint/no-dupe-class-members'?: Linter.RuleEntry<[]>
   /**
    * Disallow duplicate enum member values
-   * @see https://typescript-eslint.io/rules/no-duplicate-enum-values
+   * @see https://typescript-eslint.io/rules/no-duplicate-enum-values/
    */
   '@typescript-eslint/no-duplicate-enum-values'?: Linter.RuleEntry<[]>
   /**
    * Disallow duplicate constituents of union or intersection types
-   * @see https://typescript-eslint.io/rules/no-duplicate-type-constituents
+   * @see https://typescript-eslint.io/rules/no-duplicate-type-constituents/
    */
   '@typescript-eslint/no-duplicate-type-constituents'?: Linter.RuleEntry<TypescriptEslintNoDuplicateTypeConstituents>
   /**
    * Disallow using the `delete` operator on computed key expressions
-   * @see https://typescript-eslint.io/rules/no-dynamic-delete
+   * @see https://typescript-eslint.io/rules/no-dynamic-delete/
    */
   '@typescript-eslint/no-dynamic-delete'?: Linter.RuleEntry<[]>
   /**
    * Disallow empty functions
-   * @see https://typescript-eslint.io/rules/no-empty-function
+   * @see https://typescript-eslint.io/rules/no-empty-function/
    */
   '@typescript-eslint/no-empty-function'?: Linter.RuleEntry<TypescriptEslintNoEmptyFunction>
   /**
    * Disallow the declaration of empty interfaces
-   * @see https://typescript-eslint.io/rules/no-empty-interface
+   * @see https://typescript-eslint.io/rules/no-empty-interface/
    * @deprecated
    */
   '@typescript-eslint/no-empty-interface'?: Linter.RuleEntry<TypescriptEslintNoEmptyInterface>
   /**
    * Disallow accidentally using the "empty object" type
-   * @see https://typescript-eslint.io/rules/no-empty-object-type
+   * @see https://typescript-eslint.io/rules/no-empty-object-type/
    */
   '@typescript-eslint/no-empty-object-type'?: Linter.RuleEntry<TypescriptEslintNoEmptyObjectType>
   /**
    * Disallow the `any` type
-   * @see https://typescript-eslint.io/rules/no-explicit-any
+   * @see https://typescript-eslint.io/rules/no-explicit-any/
    */
   '@typescript-eslint/no-explicit-any'?: Linter.RuleEntry<TypescriptEslintNoExplicitAny>
   /**
    * Disallow extra non-null assertions
-   * @see https://typescript-eslint.io/rules/no-extra-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-extra-non-null-assertion/
    */
   '@typescript-eslint/no-extra-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Disallow classes used as namespaces
-   * @see https://typescript-eslint.io/rules/no-extraneous-class
+   * @see https://typescript-eslint.io/rules/no-extraneous-class/
    */
   '@typescript-eslint/no-extraneous-class'?: Linter.RuleEntry<TypescriptEslintNoExtraneousClass>
   /**
    * Require Promise-like statements to be handled appropriately
-   * @see https://typescript-eslint.io/rules/no-floating-promises
+   * @see https://typescript-eslint.io/rules/no-floating-promises/
    */
   '@typescript-eslint/no-floating-promises'?: Linter.RuleEntry<TypescriptEslintNoFloatingPromises>
   /**
    * Disallow iterating over an array with a for-in loop
-   * @see https://typescript-eslint.io/rules/no-for-in-array
+   * @see https://typescript-eslint.io/rules/no-for-in-array/
    */
   '@typescript-eslint/no-for-in-array'?: Linter.RuleEntry<[]>
   /**
    * Disallow type operations that resolve to the "empty object" type
-   * @see https://typescript-eslint.io/rules/no-generated-empty-object-type
+   * @see https://typescript-eslint.io/rules/no-generated-empty-object-type/
    */
   '@typescript-eslint/no-generated-empty-object-type'?: Linter.RuleEntry<[]>
   /**
    * Disallow the use of `eval()`-like functions
-   * @see https://typescript-eslint.io/rules/no-implied-eval
+   * @see https://typescript-eslint.io/rules/no-implied-eval/
    */
   '@typescript-eslint/no-implied-eval'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of top-level import type qualifier when an import only has specifiers with inline type qualifiers
-   * @see https://typescript-eslint.io/rules/no-import-type-side-effects
+   * @see https://typescript-eslint.io/rules/no-import-type-side-effects/
    */
   '@typescript-eslint/no-import-type-side-effects'?: Linter.RuleEntry<[]>
   /**
    * Disallow explicit type declarations for variables or parameters initialized to a number, string, or boolean
-   * @see https://typescript-eslint.io/rules/no-inferrable-types
+   * @see https://typescript-eslint.io/rules/no-inferrable-types/
    */
   '@typescript-eslint/no-inferrable-types'?: Linter.RuleEntry<TypescriptEslintNoInferrableTypes>
   /**
    * Disallow `this` keywords outside of classes or class-like objects
-   * @see https://typescript-eslint.io/rules/no-invalid-this
+   * @see https://typescript-eslint.io/rules/no-invalid-this/
    */
   '@typescript-eslint/no-invalid-this'?: Linter.RuleEntry<TypescriptEslintNoInvalidThis>
   /**
    * Disallow `void` type outside of generic or return types
-   * @see https://typescript-eslint.io/rules/no-invalid-void-type
+   * @see https://typescript-eslint.io/rules/no-invalid-void-type/
    */
   '@typescript-eslint/no-invalid-void-type'?: Linter.RuleEntry<TypescriptEslintNoInvalidVoidType>
   /**
    * Disallow function declarations that contain unsafe references inside loop statements
-   * @see https://typescript-eslint.io/rules/no-loop-func
+   * @see https://typescript-eslint.io/rules/no-loop-func/
    * @deprecated
    */
   '@typescript-eslint/no-loop-func'?: Linter.RuleEntry<[]>
   /**
    * Disallow literal numbers that lose precision
-   * @see https://typescript-eslint.io/rules/no-loss-of-precision
+   * @see https://typescript-eslint.io/rules/no-loss-of-precision/
    * @deprecated
    */
   '@typescript-eslint/no-loss-of-precision'?: Linter.RuleEntry<[]>
   /**
    * Disallow magic numbers
-   * @see https://typescript-eslint.io/rules/no-magic-numbers
+   * @see https://typescript-eslint.io/rules/no-magic-numbers/
    */
   '@typescript-eslint/no-magic-numbers'?: Linter.RuleEntry<TypescriptEslintNoMagicNumbers>
   /**
    * Disallow the `void` operator except when used to discard a value
-   * @see https://typescript-eslint.io/rules/no-meaningless-void-operator
+   * @see https://typescript-eslint.io/rules/no-meaningless-void-operator/
    */
   '@typescript-eslint/no-meaningless-void-operator'?: Linter.RuleEntry<TypescriptEslintNoMeaninglessVoidOperator>
   /**
    * Enforce valid definition of `new` and `constructor`
-   * @see https://typescript-eslint.io/rules/no-misused-new
+   * @see https://typescript-eslint.io/rules/no-misused-new/
    */
   '@typescript-eslint/no-misused-new'?: Linter.RuleEntry<[]>
   /**
    * Disallow Promises in places not designed to handle them
-   * @see https://typescript-eslint.io/rules/no-misused-promises
+   * @see https://typescript-eslint.io/rules/no-misused-promises/
    */
   '@typescript-eslint/no-misused-promises'?: Linter.RuleEntry<TypescriptEslintNoMisusedPromises>
   /**
    * Disallow using the spread operator when it might cause unexpected behavior
-   * @see https://typescript-eslint.io/rules/no-misused-spread
+   * @see https://typescript-eslint.io/rules/no-misused-spread/
    */
   '@typescript-eslint/no-misused-spread'?: Linter.RuleEntry<TypescriptEslintNoMisusedSpread>
   /**
    * Disallow enums from having both number and string members
-   * @see https://typescript-eslint.io/rules/no-mixed-enums
+   * @see https://typescript-eslint.io/rules/no-mixed-enums/
    */
   '@typescript-eslint/no-mixed-enums'?: Linter.RuleEntry<[]>
   /**
    * Disallow TypeScript namespaces
-   * @see https://typescript-eslint.io/rules/no-namespace
+   * @see https://typescript-eslint.io/rules/no-namespace/
    */
   '@typescript-eslint/no-namespace'?: Linter.RuleEntry<TypescriptEslintNoNamespace>
   /**
    * Disallow non-null assertions in the left operand of a nullish coalescing operator
-   * @see https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing
+   * @see https://typescript-eslint.io/rules/no-non-null-asserted-nullish-coalescing/
    */
   '@typescript-eslint/no-non-null-asserted-nullish-coalescing'?: Linter.RuleEntry<[]>
   /**
    * Disallow non-null assertions after an optional chain expression
-   * @see https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain
+   * @see https://typescript-eslint.io/rules/no-non-null-asserted-optional-chain/
    */
   '@typescript-eslint/no-non-null-asserted-optional-chain'?: Linter.RuleEntry<[]>
   /**
    * Disallow non-null assertions using the `!` postfix operator
-   * @see https://typescript-eslint.io/rules/no-non-null-assertion
+   * @see https://typescript-eslint.io/rules/no-non-null-assertion/
    */
   '@typescript-eslint/no-non-null-assertion'?: Linter.RuleEntry<[]>
   /**
    * Disallow variable redeclaration
-   * @see https://typescript-eslint.io/rules/no-redeclare
+   * @see https://typescript-eslint.io/rules/no-redeclare/
    */
   '@typescript-eslint/no-redeclare'?: Linter.RuleEntry<TypescriptEslintNoRedeclare>
   /**
    * Disallow members of unions and intersections that do nothing or override type information
-   * @see https://typescript-eslint.io/rules/no-redundant-type-constituents
+   * @see https://typescript-eslint.io/rules/no-redundant-type-constituents/
    */
   '@typescript-eslint/no-redundant-type-constituents'?: Linter.RuleEntry<[]>
   /**
    * Disallow invocation of `require()`
-   * @see https://typescript-eslint.io/rules/no-require-imports
+   * @see https://typescript-eslint.io/rules/no-require-imports/
    */
   '@typescript-eslint/no-require-imports'?: Linter.RuleEntry<TypescriptEslintNoRequireImports>
   /**
    * Disallow specified modules when loaded by `import`
-   * @see https://typescript-eslint.io/rules/no-restricted-imports
+   * @see https://typescript-eslint.io/rules/no-restricted-imports/
    * @deprecated
    */
   '@typescript-eslint/no-restricted-imports'?: Linter.RuleEntry<TypescriptEslintNoRestrictedImports>
   /**
    * Disallow certain types
-   * @see https://typescript-eslint.io/rules/no-restricted-types
+   * @see https://typescript-eslint.io/rules/no-restricted-types/
    */
   '@typescript-eslint/no-restricted-types'?: Linter.RuleEntry<TypescriptEslintNoRestrictedTypes>
   /**
    * Disallow variable declarations from shadowing variables declared in the outer scope
-   * @see https://typescript-eslint.io/rules/no-shadow
+   * @see https://typescript-eslint.io/rules/no-shadow/
    */
   '@typescript-eslint/no-shadow'?: Linter.RuleEntry<TypescriptEslintNoShadow>
   /**
    * Disallow aliasing `this`
-   * @see https://typescript-eslint.io/rules/no-this-alias
+   * @see https://typescript-eslint.io/rules/no-this-alias/
    */
   '@typescript-eslint/no-this-alias'?: Linter.RuleEntry<TypescriptEslintNoThisAlias>
   /**
    * Disallow type aliases
-   * @see https://typescript-eslint.io/rules/no-type-alias
+   * @see https://typescript-eslint.io/rules/no-type-alias/
    * @deprecated
    */
   '@typescript-eslint/no-type-alias'?: Linter.RuleEntry<TypescriptEslintNoTypeAlias>
   /**
    * Disallow unnecessary equality comparisons against boolean literals
-   * @see https://typescript-eslint.io/rules/no-unnecessary-boolean-literal-compare
+   * @see https://typescript-eslint.io/rules/no-unnecessary-boolean-literal-compare/
    */
   '@typescript-eslint/no-unnecessary-boolean-literal-compare'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryBooleanLiteralCompare>
   /**
    * Disallow conditionals where the type is always truthy or always falsy
-   * @see https://typescript-eslint.io/rules/no-unnecessary-condition
+   * @see https://typescript-eslint.io/rules/no-unnecessary-condition/
    */
   '@typescript-eslint/no-unnecessary-condition'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryCondition>
   /**
    * Disallow unnecessary assignment of constructor property parameter
-   * @see https://typescript-eslint.io/rules/no-unnecessary-parameter-property-assignment
+   * @see https://typescript-eslint.io/rules/no-unnecessary-parameter-property-assignment/
    */
   '@typescript-eslint/no-unnecessary-parameter-property-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow unnecessary namespace qualifiers
-   * @see https://typescript-eslint.io/rules/no-unnecessary-qualifier
+   * @see https://typescript-eslint.io/rules/no-unnecessary-qualifier/
    */
   '@typescript-eslint/no-unnecessary-qualifier'?: Linter.RuleEntry<[]>
   /**
    * Disallow unnecessary template expressions
-   * @see https://typescript-eslint.io/rules/no-unnecessary-template-expression
+   * @see https://typescript-eslint.io/rules/no-unnecessary-template-expression/
    */
   '@typescript-eslint/no-unnecessary-template-expression'?: Linter.RuleEntry<[]>
   /**
    * Disallow type arguments that are equal to the default
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-arguments
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-arguments/
    */
   '@typescript-eslint/no-unnecessary-type-arguments'?: Linter.RuleEntry<[]>
   /**
    * Disallow type assertions that do not change the type of an expression
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-assertion
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-assertion/
    */
   '@typescript-eslint/no-unnecessary-type-assertion'?: Linter.RuleEntry<TypescriptEslintNoUnnecessaryTypeAssertion>
   /**
    * Disallow unnecessary constraints on generic types
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-constraint
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-constraint/
    */
   '@typescript-eslint/no-unnecessary-type-constraint'?: Linter.RuleEntry<[]>
   /**
    * Disallow conversion idioms when they do not change the type or value of the expression
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-conversion
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-conversion/
    */
   '@typescript-eslint/no-unnecessary-type-conversion'?: Linter.RuleEntry<[]>
   /**
    * Disallow type parameters that aren't used multiple times
-   * @see https://typescript-eslint.io/rules/no-unnecessary-type-parameters
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-parameters/
    */
   '@typescript-eslint/no-unnecessary-type-parameters'?: Linter.RuleEntry<[]>
   /**
    * Disallow calling a function with a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-argument
+   * @see https://typescript-eslint.io/rules/no-unsafe-argument/
    */
   '@typescript-eslint/no-unsafe-argument'?: Linter.RuleEntry<[]>
   /**
    * Disallow assigning a value with type `any` to variables and properties
-   * @see https://typescript-eslint.io/rules/no-unsafe-assignment
+   * @see https://typescript-eslint.io/rules/no-unsafe-assignment/
    */
   '@typescript-eslint/no-unsafe-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow calling a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-call
+   * @see https://typescript-eslint.io/rules/no-unsafe-call/
    */
   '@typescript-eslint/no-unsafe-call'?: Linter.RuleEntry<[]>
   /**
    * Disallow assigning non-instance values to class instance typed locations
-   * @see https://typescript-eslint.io/rules/no-unsafe-class-instance-assignment
+   * @see https://typescript-eslint.io/rules/no-unsafe-class-instance-assignment/
    */
   '@typescript-eslint/no-unsafe-class-instance-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow unsafe declaration merging
-   * @see https://typescript-eslint.io/rules/no-unsafe-declaration-merging
+   * @see https://typescript-eslint.io/rules/no-unsafe-declaration-merging/
    */
   '@typescript-eslint/no-unsafe-declaration-merging'?: Linter.RuleEntry<[]>
   /**
    * Disallow assigning non-enum values to enum typed locations
-   * @see https://typescript-eslint.io/rules/no-unsafe-enum-assignment
+   * @see https://typescript-eslint.io/rules/no-unsafe-enum-assignment/
    */
   '@typescript-eslint/no-unsafe-enum-assignment'?: Linter.RuleEntry<[]>
   /**
    * Disallow comparing an enum value with a non-enum value
-   * @see https://typescript-eslint.io/rules/no-unsafe-enum-comparison
+   * @see https://typescript-eslint.io/rules/no-unsafe-enum-comparison/
    */
   '@typescript-eslint/no-unsafe-enum-comparison'?: Linter.RuleEntry<[]>
   /**
    * Disallow using the unsafe built-in Function type
-   * @see https://typescript-eslint.io/rules/no-unsafe-function-type
+   * @see https://typescript-eslint.io/rules/no-unsafe-function-type/
    */
   '@typescript-eslint/no-unsafe-function-type'?: Linter.RuleEntry<[]>
   /**
    * Disallow member access on a value with type `any`
-   * @see https://typescript-eslint.io/rules/no-unsafe-member-access
+   * @see https://typescript-eslint.io/rules/no-unsafe-member-access/
    */
   '@typescript-eslint/no-unsafe-member-access'?: Linter.RuleEntry<TypescriptEslintNoUnsafeMemberAccess>
   /**
    * Disallow returning a value with type `any` from a function
-   * @see https://typescript-eslint.io/rules/no-unsafe-return
+   * @see https://typescript-eslint.io/rules/no-unsafe-return/
    */
   '@typescript-eslint/no-unsafe-return'?: Linter.RuleEntry<[]>
   /**
    * Disallow type assertions that narrow a type
-   * @see https://typescript-eslint.io/rules/no-unsafe-type-assertion
+   * @see https://typescript-eslint.io/rules/no-unsafe-type-assertion/
    */
   '@typescript-eslint/no-unsafe-type-assertion'?: Linter.RuleEntry<[]>
   /**
    * Require unary negation to take a number
-   * @see https://typescript-eslint.io/rules/no-unsafe-unary-minus
+   * @see https://typescript-eslint.io/rules/no-unsafe-unary-minus/
    */
   '@typescript-eslint/no-unsafe-unary-minus'?: Linter.RuleEntry<[]>
   /**
    * Disallow unused expressions
-   * @see https://typescript-eslint.io/rules/no-unused-expressions
+   * @see https://typescript-eslint.io/rules/no-unused-expressions/
    */
   '@typescript-eslint/no-unused-expressions'?: Linter.RuleEntry<TypescriptEslintNoUnusedExpressions>
   /**
    * Disallow unused private class members
-   * @see https://typescript-eslint.io/rules/no-unused-private-class-members
+   * @see https://typescript-eslint.io/rules/no-unused-private-class-members/
    */
   '@typescript-eslint/no-unused-private-class-members'?: Linter.RuleEntry<[]>
   /**
    * Disallow unused variables
-   * @see https://typescript-eslint.io/rules/no-unused-vars
+   * @see https://typescript-eslint.io/rules/no-unused-vars/
    */
   '@typescript-eslint/no-unused-vars'?: Linter.RuleEntry<TypescriptEslintNoUnusedVars>
   /**
    * Disallow the use of variables before they are defined
-   * @see https://typescript-eslint.io/rules/no-use-before-define
+   * @see https://typescript-eslint.io/rules/no-use-before-define/
    */
   '@typescript-eslint/no-use-before-define'?: Linter.RuleEntry<TypescriptEslintNoUseBeforeDefine>
   /**
    * Disallow unnecessary constructors
-   * @see https://typescript-eslint.io/rules/no-useless-constructor
+   * @see https://typescript-eslint.io/rules/no-useless-constructor/
    */
   '@typescript-eslint/no-useless-constructor'?: Linter.RuleEntry<[]>
   /**
    * Disallow default values that will never be used
-   * @see https://typescript-eslint.io/rules/no-useless-default-assignment
+   * @see https://typescript-eslint.io/rules/no-useless-default-assignment/
    */
   '@typescript-eslint/no-useless-default-assignment'?: Linter.RuleEntry<TypescriptEslintNoUselessDefaultAssignment>
   /**
    * Disallow empty exports that don't change anything in a module file
-   * @see https://typescript-eslint.io/rules/no-useless-empty-export
+   * @see https://typescript-eslint.io/rules/no-useless-empty-export/
    */
   '@typescript-eslint/no-useless-empty-export'?: Linter.RuleEntry<[]>
   /**
    * Disallow `require` statements except in import statements
-   * @see https://typescript-eslint.io/rules/no-var-requires
+   * @see https://typescript-eslint.io/rules/no-var-requires/
    * @deprecated
    */
   '@typescript-eslint/no-var-requires'?: Linter.RuleEntry<TypescriptEslintNoVarRequires>
   /**
    * Disallow using confusing built-in primitive class wrappers
-   * @see https://typescript-eslint.io/rules/no-wrapper-object-types
+   * @see https://typescript-eslint.io/rules/no-wrapper-object-types/
    */
   '@typescript-eslint/no-wrapper-object-types'?: Linter.RuleEntry<[]>
   /**
    * Enforce non-null assertions over explicit type assertions
-   * @see https://typescript-eslint.io/rules/non-nullable-type-assertion-style
+   * @see https://typescript-eslint.io/rules/non-nullable-type-assertion-style/
    */
   '@typescript-eslint/non-nullable-type-assertion-style'?: Linter.RuleEntry<[]>
   /**
    * Disallow throwing non-`Error` values as exceptions
-   * @see https://typescript-eslint.io/rules/only-throw-error
+   * @see https://typescript-eslint.io/rules/only-throw-error/
    */
   '@typescript-eslint/only-throw-error'?: Linter.RuleEntry<TypescriptEslintOnlyThrowError>
   /**
    * Require or disallow parameter properties in class constructors
-   * @see https://typescript-eslint.io/rules/parameter-properties
+   * @see https://typescript-eslint.io/rules/parameter-properties/
    */
   '@typescript-eslint/parameter-properties'?: Linter.RuleEntry<TypescriptEslintParameterProperties>
   /**
    * Enforce the use of `as const` over literal type
-   * @see https://typescript-eslint.io/rules/prefer-as-const
+   * @see https://typescript-eslint.io/rules/prefer-as-const/
    */
   '@typescript-eslint/prefer-as-const'?: Linter.RuleEntry<[]>
   /**
    * Require destructuring from arrays and/or objects
-   * @see https://typescript-eslint.io/rules/prefer-destructuring
+   * @see https://typescript-eslint.io/rules/prefer-destructuring/
    */
   '@typescript-eslint/prefer-destructuring'?: Linter.RuleEntry<TypescriptEslintPreferDestructuring>
   /**
    * Require each enum member value to be explicitly initialized
-   * @see https://typescript-eslint.io/rules/prefer-enum-initializers
+   * @see https://typescript-eslint.io/rules/prefer-enum-initializers/
    */
   '@typescript-eslint/prefer-enum-initializers'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of Array.prototype.find() over Array.prototype.filter() followed by [0] when looking for a single result
-   * @see https://typescript-eslint.io/rules/prefer-find
+   * @see https://typescript-eslint.io/rules/prefer-find/
    */
   '@typescript-eslint/prefer-find'?: Linter.RuleEntry<[]>
   /**
    * Enforce the use of `for-of` loop over the standard `for` loop where possible
-   * @see https://typescript-eslint.io/rules/prefer-for-of
+   * @see https://typescript-eslint.io/rules/prefer-for-of/
    */
   '@typescript-eslint/prefer-for-of'?: Linter.RuleEntry<[]>
   /**
    * Enforce using function types instead of interfaces with call signatures
-   * @see https://typescript-eslint.io/rules/prefer-function-type
+   * @see https://typescript-eslint.io/rules/prefer-function-type/
    */
   '@typescript-eslint/prefer-function-type'?: Linter.RuleEntry<[]>
   /**
    * Enforce `includes` method over `indexOf` method
-   * @see https://typescript-eslint.io/rules/prefer-includes
+   * @see https://typescript-eslint.io/rules/prefer-includes/
    */
   '@typescript-eslint/prefer-includes'?: Linter.RuleEntry<[]>
   /**
    * Require all enum members to be literal values
-   * @see https://typescript-eslint.io/rules/prefer-literal-enum-member
+   * @see https://typescript-eslint.io/rules/prefer-literal-enum-member/
    */
   '@typescript-eslint/prefer-literal-enum-member'?: Linter.RuleEntry<TypescriptEslintPreferLiteralEnumMember>
   /**
    * Require using `namespace` keyword over `module` keyword to declare custom TypeScript modules
-   * @see https://typescript-eslint.io/rules/prefer-namespace-keyword
+   * @see https://typescript-eslint.io/rules/prefer-namespace-keyword/
    */
   '@typescript-eslint/prefer-namespace-keyword'?: Linter.RuleEntry<[]>
   /**
    * Enforce using the nullish coalescing operator instead of logical assignments or chaining
-   * @see https://typescript-eslint.io/rules/prefer-nullish-coalescing
+   * @see https://typescript-eslint.io/rules/prefer-nullish-coalescing/
    */
   '@typescript-eslint/prefer-nullish-coalescing'?: Linter.RuleEntry<TypescriptEslintPreferNullishCoalescing>
   /**
    * Enforce using concise optional chain expressions instead of chained logical ands, negated logical ors, or empty objects
-   * @see https://typescript-eslint.io/rules/prefer-optional-chain
+   * @see https://typescript-eslint.io/rules/prefer-optional-chain/
    */
   '@typescript-eslint/prefer-optional-chain'?: Linter.RuleEntry<TypescriptEslintPreferOptionalChain>
   /**
    * Require using Error objects as Promise rejection reasons
-   * @see https://typescript-eslint.io/rules/prefer-promise-reject-errors
+   * @see https://typescript-eslint.io/rules/prefer-promise-reject-errors/
    */
   '@typescript-eslint/prefer-promise-reject-errors'?: Linter.RuleEntry<TypescriptEslintPreferPromiseRejectErrors>
   /**
    * Require private members to be marked as `readonly` if they're never modified outside of the constructor
-   * @see https://typescript-eslint.io/rules/prefer-readonly
+   * @see https://typescript-eslint.io/rules/prefer-readonly/
    */
   '@typescript-eslint/prefer-readonly'?: Linter.RuleEntry<TypescriptEslintPreferReadonly>
   /**
    * Require function parameters to be typed as `readonly` to prevent accidental mutation of inputs
-   * @see https://typescript-eslint.io/rules/prefer-readonly-parameter-types
+   * @see https://typescript-eslint.io/rules/prefer-readonly-parameter-types/
    */
   '@typescript-eslint/prefer-readonly-parameter-types'?: Linter.RuleEntry<TypescriptEslintPreferReadonlyParameterTypes>
   /**
    * Enforce using type parameter when calling `Array#reduce` instead of using a type assertion
-   * @see https://typescript-eslint.io/rules/prefer-reduce-type-parameter
+   * @see https://typescript-eslint.io/rules/prefer-reduce-type-parameter/
    */
   '@typescript-eslint/prefer-reduce-type-parameter'?: Linter.RuleEntry<[]>
   /**
    * Enforce `RegExp#exec` over `String#match` if no global flag is provided
-   * @see https://typescript-eslint.io/rules/prefer-regexp-exec
+   * @see https://typescript-eslint.io/rules/prefer-regexp-exec/
    */
   '@typescript-eslint/prefer-regexp-exec'?: Linter.RuleEntry<[]>
   /**
    * Enforce that `this` is used when only `this` type is returned
-   * @see https://typescript-eslint.io/rules/prefer-return-this-type
+   * @see https://typescript-eslint.io/rules/prefer-return-this-type/
    */
   '@typescript-eslint/prefer-return-this-type'?: Linter.RuleEntry<[]>
   /**
    * Enforce using `String#startsWith` and `String#endsWith` over other equivalent methods of checking substrings
-   * @see https://typescript-eslint.io/rules/prefer-string-starts-ends-with
+   * @see https://typescript-eslint.io/rules/prefer-string-starts-ends-with/
    */
   '@typescript-eslint/prefer-string-starts-ends-with'?: Linter.RuleEntry<TypescriptEslintPreferStringStartsEndsWith>
   /**
    * Enforce using `@ts-expect-error` over `@ts-ignore`
-   * @see https://typescript-eslint.io/rules/prefer-ts-expect-error
+   * @see https://typescript-eslint.io/rules/prefer-ts-expect-error/
    * @deprecated
    */
   '@typescript-eslint/prefer-ts-expect-error'?: Linter.RuleEntry<[]>
   /**
    * Require any function or method that returns a Promise to be marked async
-   * @see https://typescript-eslint.io/rules/promise-function-async
+   * @see https://typescript-eslint.io/rules/promise-function-async/
    */
   '@typescript-eslint/promise-function-async'?: Linter.RuleEntry<TypescriptEslintPromiseFunctionAsync>
   /**
    * Enforce that `get()` types should be assignable to their equivalent `set()` type
-   * @see https://typescript-eslint.io/rules/related-getter-setter-pairs
+   * @see https://typescript-eslint.io/rules/related-getter-setter-pairs/
    */
   '@typescript-eslint/related-getter-setter-pairs'?: Linter.RuleEntry<[]>
   /**
    * Require `Array#sort` and `Array#toSorted` calls to always provide a `compareFunction`
-   * @see https://typescript-eslint.io/rules/require-array-sort-compare
+   * @see https://typescript-eslint.io/rules/require-array-sort-compare/
    */
   '@typescript-eslint/require-array-sort-compare'?: Linter.RuleEntry<TypescriptEslintRequireArraySortCompare>
   /**
    * Disallow async functions which do not return promises and have no `await` expression
-   * @see https://typescript-eslint.io/rules/require-await
+   * @see https://typescript-eslint.io/rules/require-await/
    */
   '@typescript-eslint/require-await'?: Linter.RuleEntry<[]>
   /**
    * Require both operands of addition to be the same type and be `bigint`, `number`, or `string`
-   * @see https://typescript-eslint.io/rules/restrict-plus-operands
+   * @see https://typescript-eslint.io/rules/restrict-plus-operands/
    */
   '@typescript-eslint/restrict-plus-operands'?: Linter.RuleEntry<TypescriptEslintRestrictPlusOperands>
   /**
    * Enforce template literal expressions to be of `string` type
-   * @see https://typescript-eslint.io/rules/restrict-template-expressions
+   * @see https://typescript-eslint.io/rules/restrict-template-expressions/
    */
   '@typescript-eslint/restrict-template-expressions'?: Linter.RuleEntry<TypescriptEslintRestrictTemplateExpressions>
   /**
    * Enforce consistent awaiting of returned promises
-   * @see https://typescript-eslint.io/rules/return-await
+   * @see https://typescript-eslint.io/rules/return-await/
    */
   '@typescript-eslint/return-await'?: Linter.RuleEntry<TypescriptEslintReturnAwait>
   /**
    * Enforce constituents of a type union/intersection to be sorted alphabetically
-   * @see https://typescript-eslint.io/rules/sort-type-constituents
+   * @see https://typescript-eslint.io/rules/sort-type-constituents/
    * @deprecated
    */
   '@typescript-eslint/sort-type-constituents'?: Linter.RuleEntry<TypescriptEslintSortTypeConstituents>
   /**
    * Disallow certain types in boolean expressions
-   * @see https://typescript-eslint.io/rules/strict-boolean-expressions
+   * @see https://typescript-eslint.io/rules/strict-boolean-expressions/
    */
   '@typescript-eslint/strict-boolean-expressions'?: Linter.RuleEntry<TypescriptEslintStrictBooleanExpressions>
   /**
    * Disallow passing a value-returning function in a position accepting a void function
-   * @see https://typescript-eslint.io/rules/strict-void-return
+   * @see https://typescript-eslint.io/rules/strict-void-return/
    */
   '@typescript-eslint/strict-void-return'?: Linter.RuleEntry<TypescriptEslintStrictVoidReturn>
   /**
    * Require switch-case statements to be exhaustive
-   * @see https://typescript-eslint.io/rules/switch-exhaustiveness-check
+   * @see https://typescript-eslint.io/rules/switch-exhaustiveness-check/
    */
   '@typescript-eslint/switch-exhaustiveness-check'?: Linter.RuleEntry<TypescriptEslintSwitchExhaustivenessCheck>
   /**
    * Disallow certain triple slash directives in favor of ES6-style import declarations
-   * @see https://typescript-eslint.io/rules/triple-slash-reference
+   * @see https://typescript-eslint.io/rules/triple-slash-reference/
    */
   '@typescript-eslint/triple-slash-reference'?: Linter.RuleEntry<TypescriptEslintTripleSlashReference>
   /**
    * Require type annotations in certain places
-   * @see https://typescript-eslint.io/rules/typedef
+   * @see https://typescript-eslint.io/rules/typedef/
    * @deprecated
    */
   '@typescript-eslint/typedef'?: Linter.RuleEntry<TypescriptEslintTypedef>
   /**
    * Enforce unbound methods are called with their expected scope
-   * @see https://typescript-eslint.io/rules/unbound-method
+   * @see https://typescript-eslint.io/rules/unbound-method/
    */
   '@typescript-eslint/unbound-method'?: Linter.RuleEntry<TypescriptEslintUnboundMethod>
   /**
    * Disallow two overloads that could be unified into one with a union or an optional/rest parameter
-   * @see https://typescript-eslint.io/rules/unified-signatures
+   * @see https://typescript-eslint.io/rules/unified-signatures/
    */
   '@typescript-eslint/unified-signatures'?: Linter.RuleEntry<TypescriptEslintUnifiedSignatures>
   /**
    * Enforce typing arguments in Promise rejection callbacks as `unknown`
-   * @see https://typescript-eslint.io/rules/use-unknown-in-catch-callback-variable
+   * @see https://typescript-eslint.io/rules/use-unknown-in-catch-callback-variable/
    */
   '@typescript-eslint/use-unknown-in-catch-callback-variable'?: Linter.RuleEntry<[]>
   /**
@@ -2352,258 +2352,263 @@ export interface RuleOptions {
   'implicit-arrow-linebreak'?: Linter.RuleEntry<ImplicitArrowLinebreak>
   /**
    * Forbid authoring of barrel files.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/avoid-barrel-files.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/avoid-barrel-files.md
    */
   'import-x/avoid-barrel-files'?: Linter.RuleEntry<ImportXAvoidBarrelFiles>
   /**
    * Forbid importing barrel files.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/avoid-importing-barrel-files.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/avoid-importing-barrel-files.md
    */
   'import-x/avoid-importing-barrel-files'?: Linter.RuleEntry<ImportXAvoidImportingBarrelFiles>
   /**
    * Forbid namespace imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/avoid-namespace-import.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/avoid-namespace-import.md
    */
   'import-x/avoid-namespace-import'?: Linter.RuleEntry<ImportXAvoidNamespaceImport>
   /**
    * Forbid re-exporting * from a module.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/avoid-re-export-all.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/avoid-re-export-all.md
    */
   'import-x/avoid-re-export-all'?: Linter.RuleEntry<[]>
   /**
    * Enforce or ban the use of inline type-only markers for named imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/consistent-type-specifier-style.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/consistent-type-specifier-style.md
    */
   'import-x/consistent-type-specifier-style'?: Linter.RuleEntry<ImportXConsistentTypeSpecifierStyle>
   /**
    * Ensure a default export is present, given a default import.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/default.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/default.md
    */
   'import-x/default'?: Linter.RuleEntry<[]>
   /**
    * Enforce a leading comment with the webpackChunkName for dynamic imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/dynamic-import-chunkname.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/dynamic-import-chunkname.md
    */
   'import-x/dynamic-import-chunkname'?: Linter.RuleEntry<ImportXDynamicImportChunkname>
   /**
    * Forbid any invalid exports, i.e. re-export of the same name.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/export.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/export.md
    */
   'import-x/export'?: Linter.RuleEntry<[]>
   /**
    * Ensure all exports appear after other statements.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/exports-last.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/exports-last.md
    */
   'import-x/exports-last'?: Linter.RuleEntry<[]>
   /**
    * Ensure consistent use of file extension within the import path.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/extensions.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/extensions.md
    */
   'import-x/extensions'?: Linter.RuleEntry<ImportXExtensions>
   /**
    * Ensure all imports appear before other statements.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/first.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/first.md
    */
   'import-x/first'?: Linter.RuleEntry<ImportXFirst>
   /**
    * Prefer named exports to be grouped together in a single export declaration.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/group-exports.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/group-exports.md
    */
   'import-x/group-exports'?: Linter.RuleEntry<[]>
   /**
    * Replaced by `import-x/first`.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/imports-first.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/imports-first.md
    * @deprecated
    */
   'import-x/imports-first'?: Linter.RuleEntry<ImportXImportsFirst>
   /**
    * Enforce the maximum number of dependencies a module can have.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/max-dependencies.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/max-dependencies.md
    */
   'import-x/max-dependencies'?: Linter.RuleEntry<ImportXMaxDependencies>
   /**
    * Ensure named imports correspond to a named export in the remote file.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/named.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/named.md
    */
   'import-x/named'?: Linter.RuleEntry<ImportXNamed>
   /**
    * Ensure imported namespaces contain dereferenced properties as they are dereferenced.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/namespace.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/namespace.md
    */
   'import-x/namespace'?: Linter.RuleEntry<ImportXNamespace>
   /**
    * Enforce a newline after import statements.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/newline-after-import.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/newline-after-import.md
    */
   'import-x/newline-after-import'?: Linter.RuleEntry<ImportXNewlineAfterImport>
   /**
    * Forbid import of modules using absolute paths.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-absolute-path.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-absolute-path.md
    */
   'import-x/no-absolute-path'?: Linter.RuleEntry<ImportXNoAbsolutePath>
   /**
    * Forbid AMD `require` and `define` calls.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-amd.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-amd.md
    */
   'import-x/no-amd'?: Linter.RuleEntry<[]>
   /**
    * Forbid anonymous values as default exports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-anonymous-default-export.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-anonymous-default-export.md
    */
   'import-x/no-anonymous-default-export'?: Linter.RuleEntry<ImportXNoAnonymousDefaultExport>
   /**
    * Forbid CommonJS `require` calls and `module.exports` or `exports.*`.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-commonjs.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-commonjs.md
    */
   'import-x/no-commonjs'?: Linter.RuleEntry<ImportXNoCommonjs>
   /**
    * Forbid a module from importing a module with a dependency path back to itself.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-cycle.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-cycle.md
    */
   'import-x/no-cycle'?: Linter.RuleEntry<ImportXNoCycle>
   /**
    * Forbid default exports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-default-export.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-default-export.md
    */
   'import-x/no-default-export'?: Linter.RuleEntry<[]>
   /**
    * Forbid imported names marked with `@deprecated` documentation tag.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-deprecated.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-deprecated.md
    */
   'import-x/no-deprecated'?: Linter.RuleEntry<[]>
   /**
    * Forbid repeated import of the same module in multiple places.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-duplicates.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-duplicates.md
    */
   'import-x/no-duplicates'?: Linter.RuleEntry<ImportXNoDuplicates>
   /**
    * Forbid `require()` calls with expressions.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-dynamic-require.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-dynamic-require.md
    */
   'import-x/no-dynamic-require'?: Linter.RuleEntry<ImportXNoDynamicRequire>
   /**
    * Forbid empty named import blocks.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-empty-named-blocks.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-empty-named-blocks.md
    */
   'import-x/no-empty-named-blocks'?: Linter.RuleEntry<[]>
   /**
    * Forbid the use of extraneous packages.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-extraneous-dependencies.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-extraneous-dependencies.md
    */
   'import-x/no-extraneous-dependencies'?: Linter.RuleEntry<ImportXNoExtraneousDependencies>
   /**
    * Forbid import statements with CommonJS module.exports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-import-module-exports.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-import-module-exports.md
    */
   'import-x/no-import-module-exports'?: Linter.RuleEntry<ImportXNoImportModuleExports>
   /**
    * Forbid importing the submodules of other modules.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-internal-modules.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-internal-modules.md
    */
   'import-x/no-internal-modules'?: Linter.RuleEntry<ImportXNoInternalModules>
   /**
    * Forbid the use of mutable exports with `var` or `let`.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-mutable-exports.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-mutable-exports.md
    */
   'import-x/no-mutable-exports'?: Linter.RuleEntry<[]>
   /**
    * Forbid use of exported name as identifier of default export.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-named-as-default.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-named-as-default.md
    */
   'import-x/no-named-as-default'?: Linter.RuleEntry<[]>
   /**
    * Forbid use of exported name as property of default export.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-named-as-default-member.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-named-as-default-member.md
    */
   'import-x/no-named-as-default-member'?: Linter.RuleEntry<[]>
   /**
    * Forbid named default exports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-named-default.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-named-default.md
    */
   'import-x/no-named-default'?: Linter.RuleEntry<[]>
   /**
    * Forbid named exports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-named-export.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-named-export.md
    */
   'import-x/no-named-export'?: Linter.RuleEntry<[]>
   /**
    * Forbid namespace (a.k.a. "wildcard" `*`) imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-namespace.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-namespace.md
    */
   'import-x/no-namespace'?: Linter.RuleEntry<ImportXNoNamespace>
   /**
    * Forbid Node.js builtin modules.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-nodejs-modules.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-nodejs-modules.md
    */
   'import-x/no-nodejs-modules'?: Linter.RuleEntry<ImportXNoNodejsModules>
   /**
    * Forbid importing packages through relative paths.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-relative-packages.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-relative-packages.md
    */
   'import-x/no-relative-packages'?: Linter.RuleEntry<ImportXNoRelativePackages>
   /**
    * Forbid importing modules from parent directories.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-relative-parent-imports.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-relative-parent-imports.md
    */
   'import-x/no-relative-parent-imports'?: Linter.RuleEntry<ImportXNoRelativeParentImports>
   /**
    * Forbid importing a default export by a different name.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-rename-default.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-rename-default.md
    */
   'import-x/no-rename-default'?: Linter.RuleEntry<ImportXNoRenameDefault>
   /**
    * Enforce which files can be imported in a given folder.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-restricted-paths.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-restricted-paths.md
    */
   'import-x/no-restricted-paths'?: Linter.RuleEntry<ImportXNoRestrictedPaths>
   /**
    * Forbid a module from importing itself.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-self-import.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-self-import.md
    */
   'import-x/no-self-import'?: Linter.RuleEntry<[]>
   /**
+   * Forbid a package from importing itself through its own `exports` map.
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-self-package-import.md
+   */
+  'import-x/no-self-package-import'?: Linter.RuleEntry<ImportXNoSelfPackageImport>
+  /**
    * Forbid unassigned imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-unassigned-import.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-unassigned-import.md
    */
   'import-x/no-unassigned-import'?: Linter.RuleEntry<ImportXNoUnassignedImport>
   /**
    * Ensure imports point to a file/module that can be resolved.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-unresolved.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-unresolved.md
    */
   'import-x/no-unresolved'?: Linter.RuleEntry<ImportXNoUnresolved>
   /**
    * Forbid modules without exports, or exports without matching import in another module.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-unused-modules.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-unused-modules.md
    */
   'import-x/no-unused-modules'?: Linter.RuleEntry<ImportXNoUnusedModules>
   /**
    * Forbid unnecessary path segments in import and require statements.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-useless-path-segments.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-useless-path-segments.md
    */
   'import-x/no-useless-path-segments'?: Linter.RuleEntry<ImportXNoUselessPathSegments>
   /**
    * Forbid webpack loader syntax in imports.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/no-webpack-loader-syntax.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/no-webpack-loader-syntax.md
    */
   'import-x/no-webpack-loader-syntax'?: Linter.RuleEntry<[]>
   /**
    * Enforce a convention in module import order.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/order.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/order.md
    */
   'import-x/order'?: Linter.RuleEntry<ImportXOrder>
   /**
    * Prefer a default export if module exports a single name or multiple names.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/prefer-default-export.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/prefer-default-export.md
    */
   'import-x/prefer-default-export'?: Linter.RuleEntry<ImportXPreferDefaultExport>
   /**
    * Enforce using namespace imports for specific modules, like `react`/`react-dom`, etc.
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/prefer-namespace-import.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/prefer-namespace-import.md
    */
   'import-x/prefer-namespace-import'?: Linter.RuleEntry<ImportXPreferNamespaceImport>
   /**
    * Forbid potentially ambiguous parse goal (`script` vs. `module`).
-   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.18.1/docs/rules/unambiguous.md
+   * @see https://github.com/un-ts/eslint-plugin-import-x/blob/v4.19.0/docs/rules/unambiguous.md
    */
   'import-x/unambiguous'?: Linter.RuleEntry<[]>
   /**
@@ -4075,517 +4080,522 @@ export interface RuleOptions {
   'operator-linebreak'?: Linter.RuleEntry<OperatorLinebreak>
   /**
    * Enforce that names for bin properties are in kebab case.
-   * @see https://eslint-plugin-package-json.dev/rules/bin-name-casing
+   * @see https://eslint-plugin-package-json.dev/rules/bin-name-casing/
    */
   'package-json/bin-name-casing'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the package manager is declared in either `packageManager` or `devEngines.packageManager`.
-   * @see https://eslint-plugin-package-json.dev/rules/consistent-package-manager-declaration
+   * @see https://eslint-plugin-package-json.dev/rules/consistent-package-manager-declaration/
    */
   'package-json/consistent-package-manager-declaration'?: Linter.RuleEntry<PackageJsonConsistentPackageManagerDeclaration>
   /**
    * Enforce a consistent spelling for properties that have a well-known alias.
-   * @see https://eslint-plugin-package-json.dev/rules/consistent-property-aliases
+   * @see https://eslint-plugin-package-json.dev/rules/consistent-property-aliases/
    */
   'package-json/consistent-property-aliases'?: Linter.RuleEntry<PackageJsonConsistentPropertyAliases>
   /**
    * Enforce consistent format for the exports field (implicit or explicit subpaths).
-   * @see https://eslint-plugin-package-json.dev/rules/exports-subpaths-style
+   * @see https://eslint-plugin-package-json.dev/rules/exports-subpaths-style/
    */
   'package-json/exports-subpaths-style'?: Linter.RuleEntry<PackageJsonExportsSubpathsStyle>
   /**
    * Reports on unnecessary empty arrays and objects.
-   * @see https://eslint-plugin-package-json.dev/rules/no-empty-fields
+   * @see https://eslint-plugin-package-json.dev/rules/no-empty-fields/
    */
   'package-json/no-empty-fields'?: Linter.RuleEntry<PackageJsonNoEmptyFields>
   /**
    * Requires that dependencies do not use local file paths, which will likely result in errors when installing from a registry.
-   * @see https://eslint-plugin-package-json.dev/rules/no-local-dependencies
+   * @see https://eslint-plugin-package-json.dev/rules/no-local-dependencies/
    */
   'package-json/no-local-dependencies'?: Linter.RuleEntry<PackageJsonNoLocalDependencies>
   /**
+   * Reports individual `scripts` that likely won't work on all platforms.
+   * @see https://eslint-plugin-package-json.dev/rules/no-nonportable-scripts/
+   */
+  'package-json/no-nonportable-scripts'?: Linter.RuleEntry<PackageJsonNoNonportableScripts>
+  /**
    * Prevents adding unnecessary / redundant files.
-   * @see https://eslint-plugin-package-json.dev/rules/no-redundant-files
+   * @see https://eslint-plugin-package-json.dev/rules/no-redundant-files/
    */
   'package-json/no-redundant-files'?: Linter.RuleEntry<[]>
   /**
    * Warns when publishConfig.access is used in unscoped packages.
-   * @see https://eslint-plugin-package-json.dev/rules/no-redundant-publishConfig
+   * @see https://eslint-plugin-package-json.dev/rules/no-redundant-publishConfig/
    */
   'package-json/no-redundant-publishConfig'?: Linter.RuleEntry<[]>
   /**
    * Enforces that package properties are declared in a consistent order.
-   * @see https://eslint-plugin-package-json.dev/rules/order-properties
+   * @see https://eslint-plugin-package-json.dev/rules/order-properties/
    */
   'package-json/order-properties'?: Linter.RuleEntry<PackageJsonOrderProperties>
   /**
    * Require that dependencies declared with workspace protocol use a rolling workspace spec instead of a specific semver range.
-   * @see https://eslint-plugin-package-json.dev/rules/prefer-rolling-workspace-spec
+   * @see https://eslint-plugin-package-json.dev/rules/prefer-rolling-workspace-spec/
    */
   'package-json/prefer-rolling-workspace-spec'?: Linter.RuleEntry<PackageJsonPreferRollingWorkspaceSpec>
   /**
    * Enforce that package names use a specific scope or set of scopes.
-   * @see https://eslint-plugin-package-json.dev/rules/prefer-scoped-name
+   * @see https://eslint-plugin-package-json.dev/rules/prefer-scoped-name/
    */
   'package-json/prefer-scoped-name'?: Linter.RuleEntry<PackageJsonPreferScopedName>
   /**
    * Enforce either object or shorthand declaration for repository.
-   * @see https://eslint-plugin-package-json.dev/rules/repository-shorthand
+   * @see https://eslint-plugin-package-json.dev/rules/repository-shorthand/
    */
   'package-json/repository-shorthand'?: Linter.RuleEntry<PackageJsonRepositoryShorthand>
   /**
    * Ensures that proper attribution is included, requiring that either `author` or `contributors` is defined, and that if `contributors` is present, it should include at least one contributor.
-   * @see https://eslint-plugin-package-json.dev/rules/require-attribution
+   * @see https://eslint-plugin-package-json.dev/rules/require-attribution/
    */
   'package-json/require-attribution'?: Linter.RuleEntry<PackageJsonRequireAttribution>
   /**
    * Requires the `author` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-author
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-author/
    */
   'package-json/require-author'?: Linter.RuleEntry<PackageJsonRequireAuthor>
   /**
    * Requires the `bin` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bin
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bin/
    */
   'package-json/require-bin'?: Linter.RuleEntry<PackageJsonRequireBin>
   /**
    * Requires the `browser` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-browser
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-browser/
    */
   'package-json/require-browser'?: Linter.RuleEntry<PackageJsonRequireBrowser>
   /**
    * Requires the `bugs` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bugs
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bugs/
    */
   'package-json/require-bugs'?: Linter.RuleEntry<PackageJsonRequireBugs>
   /**
    * Requires the `bundleDependencies` property (or its alias `bundledDependencies`) to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bundleDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-bundleDependencies/
    */
   'package-json/require-bundleDependencies'?: Linter.RuleEntry<PackageJsonRequireBundleDependencies>
   /**
    * Requires the `config` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-config
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-config/
    */
   'package-json/require-config'?: Linter.RuleEntry<PackageJsonRequireConfig>
   /**
    * Requires the `contributors` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-contributors
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-contributors/
    */
   'package-json/require-contributors'?: Linter.RuleEntry<PackageJsonRequireContributors>
   /**
    * Requires the `cpu` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-cpu
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-cpu/
    */
   'package-json/require-cpu'?: Linter.RuleEntry<PackageJsonRequireCpu>
   /**
    * Requires the `dependencies` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-dependencies
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-dependencies/
    */
   'package-json/require-dependencies'?: Linter.RuleEntry<PackageJsonRequireDependencies>
   /**
    * Requires the `description` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-description
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-description/
    */
   'package-json/require-description'?: Linter.RuleEntry<PackageJsonRequireDescription>
   /**
    * Requires the `devDependencies` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-devDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-devDependencies/
    */
   'package-json/require-devDependencies'?: Linter.RuleEntry<PackageJsonRequireDevDependencies>
   /**
    * Requires the `devEngines` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-devEngines
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-devEngines/
    */
   'package-json/require-devEngines'?: Linter.RuleEntry<PackageJsonRequireDevEngines>
   /**
    * Requires the `directories` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-directories
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-directories/
    */
   'package-json/require-directories'?: Linter.RuleEntry<PackageJsonRequireDirectories>
   /**
    * Requires the `engines` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-engines
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-engines/
    */
   'package-json/require-engines'?: Linter.RuleEntry<PackageJsonRequireEngines>
   /**
    * Requires the `exports` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-exports
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-exports/
    */
   'package-json/require-exports'?: Linter.RuleEntry<PackageJsonRequireExports>
   /**
    * Requires the `files` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-files
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-files/
    */
   'package-json/require-files'?: Linter.RuleEntry<PackageJsonRequireFiles>
   /**
    * Requires the `funding` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-funding
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-funding/
    */
   'package-json/require-funding'?: Linter.RuleEntry<PackageJsonRequireFunding>
   /**
    * Requires the `gypfile` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-gypfile
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-gypfile/
    */
   'package-json/require-gypfile'?: Linter.RuleEntry<PackageJsonRequireGypfile>
   /**
    * Requires the `homepage` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-homepage
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-homepage/
    */
   'package-json/require-homepage'?: Linter.RuleEntry<PackageJsonRequireHomepage>
   /**
    * Requires the `keywords` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-keywords
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-keywords/
    */
   'package-json/require-keywords'?: Linter.RuleEntry<PackageJsonRequireKeywords>
   /**
    * Requires the `libc` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-libc
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-libc/
    */
   'package-json/require-libc'?: Linter.RuleEntry<PackageJsonRequireLibc>
   /**
    * Requires the `license` property (or its alias `licence`) to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-license
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-license/
    */
   'package-json/require-license'?: Linter.RuleEntry<PackageJsonRequireLicense>
   /**
    * Requires the `main` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-main
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-main/
    */
   'package-json/require-main'?: Linter.RuleEntry<PackageJsonRequireMain>
   /**
    * Requires the `man` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-man
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-man/
    */
   'package-json/require-man'?: Linter.RuleEntry<PackageJsonRequireMan>
   /**
    * Requires the `module` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-module
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-module/
    */
   'package-json/require-module'?: Linter.RuleEntry<PackageJsonRequireModule>
   /**
    * Requires the `name` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-name
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-name/
    */
   'package-json/require-name'?: Linter.RuleEntry<PackageJsonRequireName>
   /**
    * Requires the `optionalDependencies` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-optionalDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-optionalDependencies/
    */
   'package-json/require-optionalDependencies'?: Linter.RuleEntry<PackageJsonRequireOptionalDependencies>
   /**
    * Requires the `os` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-os
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-os/
    */
   'package-json/require-os'?: Linter.RuleEntry<PackageJsonRequireOs>
   /**
    * Reports unrestricted npm override selectors that can affect multiple dependency versions.
-   * @see https://eslint-plugin-package-json.dev/rules/require-override-restrictions
+   * @see https://eslint-plugin-package-json.dev/rules/require-override-restrictions/
    */
   'package-json/require-override-restrictions'?: Linter.RuleEntry<[]>
   /**
    * Ensures that if a package specifies `exports` (or `publishConfig.exports`), an explicit `package.json` export is included.
-   * @see https://eslint-plugin-package-json.dev/rules/require-package-json-export
+   * @see https://eslint-plugin-package-json.dev/rules/require-package-json-export/
    */
   'package-json/require-package-json-export'?: Linter.RuleEntry<[]>
   /**
    * Requires the `packageManager` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-packageManager
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-packageManager/
    */
   'package-json/require-packageManager'?: Linter.RuleEntry<PackageJsonRequirePackageManager>
   /**
    * Requires the `peerDependencies` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-peerDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-peerDependencies/
    */
   'package-json/require-peerDependencies'?: Linter.RuleEntry<PackageJsonRequirePeerDependencies>
   /**
    * Requires the `peerDependenciesMeta` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-peerDependenciesMeta
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-peerDependenciesMeta/
    */
   'package-json/require-peerDependenciesMeta'?: Linter.RuleEntry<PackageJsonRequirePeerDependenciesMeta>
   /**
    * Requires the `private` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-private
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-private/
    */
   'package-json/require-private'?: Linter.RuleEntry<[]>
   /**
    * Requires the `publishConfig` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-publishConfig
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-publishConfig/
    */
   'package-json/require-publishConfig'?: Linter.RuleEntry<PackageJsonRequirePublishConfig>
   /**
    * Requires the `repository` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-repository
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-repository/
    */
   'package-json/require-repository'?: Linter.RuleEntry<PackageJsonRequireRepository>
   /**
    * Requires the `scripts` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-scripts
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-scripts/
    */
   'package-json/require-scripts'?: Linter.RuleEntry<PackageJsonRequireScripts>
   /**
    * Requires the `sideEffects` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-sideEffects
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-sideEffects/
    */
   'package-json/require-sideEffects'?: Linter.RuleEntry<PackageJsonRequireSideEffects>
   /**
    * Requires the `type` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-type
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-type/
    */
   'package-json/require-type'?: Linter.RuleEntry<PackageJsonRequireType>
   /**
    * Requires the `types` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-types
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-types/
    */
   'package-json/require-types'?: Linter.RuleEntry<PackageJsonRequireTypes>
   /**
    * Requires the `version` property to be present.
-   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-version
+   * @see https://eslint-plugin-package-json.dev/rules/require-properties/require-version/
    */
   'package-json/require-version'?: Linter.RuleEntry<PackageJsonRequireVersion>
   /**
    * Restricts the range of dependencies to allow or disallow specific types of ranges.
-   * @see https://eslint-plugin-package-json.dev/rules/restrict-dependency-ranges
+   * @see https://eslint-plugin-package-json.dev/rules/restrict-dependency-ranges/
    */
   'package-json/restrict-dependency-ranges'?: Linter.RuleEntry<PackageJsonRestrictDependencyRanges>
   /**
    * Restricts dependency dist-tags to an allowed list and selected dependency types.
-   * @see https://eslint-plugin-package-json.dev/rules/restrict-dist-tags
+   * @see https://eslint-plugin-package-json.dev/rules/restrict-dist-tags/
    */
   'package-json/restrict-dist-tags'?: Linter.RuleEntry<PackageJsonRestrictDistTags>
   /**
    * Disallows unnecessary properties in private packages.
-   * @see https://eslint-plugin-package-json.dev/rules/restrict-private-properties
+   * @see https://eslint-plugin-package-json.dev/rules/restrict-private-properties/
    */
   'package-json/restrict-private-properties'?: Linter.RuleEntry<PackageJsonRestrictPrivateProperties>
   /**
    * Disallows specified top-level properties in package.json.
-   * @see https://eslint-plugin-package-json.dev/rules/restrict-top-level-properties
+   * @see https://eslint-plugin-package-json.dev/rules/restrict-top-level-properties/
    */
   'package-json/restrict-top-level-properties'?: Linter.RuleEntry<PackageJsonRestrictTopLevelProperties>
   /**
    * Enforce that names for `scripts` are in kebab case (optionally separated by colons).
-   * @see https://eslint-plugin-package-json.dev/rules/scripts-name-casing
+   * @see https://eslint-plugin-package-json.dev/rules/scripts-name-casing/
    */
   'package-json/scripts-name-casing'?: Linter.RuleEntry<PackageJsonScriptsNameCasing>
   /**
    * Selected collections must be in a consistent order (lexicographical for most; lifecycle-aware for scripts).
-   * @see https://eslint-plugin-package-json.dev/rules/sort-collections
+   * @see https://eslint-plugin-package-json.dev/rules/sort-collections/
    */
   'package-json/sort-collections'?: Linter.RuleEntry<PackageJsonSortCollections>
   /**
    * Requires that all peer dependencies are also declared as dev dependencies
-   * @see https://eslint-plugin-package-json.dev/rules/specify-peers-locally
+   * @see https://eslint-plugin-package-json.dev/rules/specify-peers-locally/
    */
   'package-json/specify-peers-locally'?: Linter.RuleEntry<[]>
   /**
    * Checks a dependency isn't specified more than once (i.e. in `dependencies` and `devDependencies`)
-   * @see https://eslint-plugin-package-json.dev/rules/unique-dependencies
+   * @see https://eslint-plugin-package-json.dev/rules/unique-dependencies/
    */
   'package-json/unique-dependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `author` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-author
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-author/
    */
   'package-json/valid-author'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `bin` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bin
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bin/
    */
   'package-json/valid-bin'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `browser` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-browser
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-browser/
    */
   'package-json/valid-browser'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `bugs` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bugs
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bugs/
    */
   'package-json/valid-bugs'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `bundleDependencies` property (or its alias `bundledDependencies`) is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bundleDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-bundleDependencies/
    */
   'package-json/valid-bundleDependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `config` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-config
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-config/
    */
   'package-json/valid-config'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `contributors` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-contributors
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-contributors/
    */
   'package-json/valid-contributors'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `cpu` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-cpu
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-cpu/
    */
   'package-json/valid-cpu'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `dependencies` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-dependencies
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-dependencies/
    */
   'package-json/valid-dependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `description` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-description
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-description/
    */
   'package-json/valid-description'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `devDependencies` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-devDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-devDependencies/
    */
   'package-json/valid-devDependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `devEngines` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-devEngines
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-devEngines/
    */
   'package-json/valid-devEngines'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `directories` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-directories
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-directories/
    */
   'package-json/valid-directories'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `engines` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-engines
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-engines/
    */
   'package-json/valid-engines'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `exports` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-exports
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-exports/
    */
   'package-json/valid-exports'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `files` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-files
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-files/
    */
   'package-json/valid-files'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `funding` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-funding
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-funding/
    */
   'package-json/valid-funding'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `gypfile` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-gypfile
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-gypfile/
    */
   'package-json/valid-gypfile'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `homepage` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-homepage
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-homepage/
    */
   'package-json/valid-homepage'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `keywords` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-keywords
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-keywords/
    */
   'package-json/valid-keywords'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `libc` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-libc
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-libc/
    */
   'package-json/valid-libc'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `license` property (or its alias `licence`) is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-license
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-license/
    */
   'package-json/valid-license'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `main` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-main
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-main/
    */
   'package-json/valid-main'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `man` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-man
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-man/
    */
   'package-json/valid-man'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `module` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-module
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-module/
    */
   'package-json/valid-module'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `name` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-name
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-name/
    */
   'package-json/valid-name'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `optionalDependencies` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-optionalDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-optionalDependencies/
    */
   'package-json/valid-optionalDependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `os` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-os
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-os/
    */
   'package-json/valid-os'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `packageManager` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-packageManager
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-packageManager/
    */
   'package-json/valid-packageManager'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `peerDependencies` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-peerDependencies
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-peerDependencies/
    */
   'package-json/valid-peerDependencies'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `peerDependenciesMeta` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-peerDependenciesMeta
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-peerDependenciesMeta/
    */
   'package-json/valid-peerDependenciesMeta'?: Linter.RuleEntry<[]>
   /**
    * Enforces that any dependencies declared in `peerDependenciesMeta` are also defined in the package's `peerDependencies`.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-peerDependenciesMeta-relationship
+   * @see https://eslint-plugin-package-json.dev/rules/valid-peerDependenciesMeta-relationship/
    */
   'package-json/valid-peerDependenciesMeta-relationship'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `private` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-private
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-private/
    */
   'package-json/valid-private'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `publishConfig` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-publishConfig
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-publishConfig/
    */
   'package-json/valid-publishConfig'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `repository` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-repository
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-repository/
    */
   'package-json/valid-repository'?: Linter.RuleEntry<[]>
   /**
    * Enforce that if repository directory is specified, it matches the path to the package.json file
-   * @see https://eslint-plugin-package-json.dev/rules/valid-repository-directory
+   * @see https://eslint-plugin-package-json.dev/rules/valid-repository-directory/
    */
   'package-json/valid-repository-directory'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `scripts` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-scripts
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-scripts/
    */
   'package-json/valid-scripts'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `sideEffects` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-sideEffects
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-sideEffects/
    */
   'package-json/valid-sideEffects'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `type` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-type
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-type/
    */
   'package-json/valid-type'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `version` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-version
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-version/
    */
   'package-json/valid-version'?: Linter.RuleEntry<[]>
   /**
    * Enforce that the `workspaces` property is valid.
-   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-workspaces
+   * @see https://eslint-plugin-package-json.dev/rules/valid-properties/valid-workspaces/
    */
   'package-json/valid-workspaces'?: Linter.RuleEntry<[]>
   /**
@@ -8166,7 +8176,7 @@ export interface RuleOptions {
    */
   'vue/define-macros-order'?: Linter.RuleEntry<VueDefineMacrosOrder>
   /**
-   * enforce declaration style of `defineProps`
+   * enforce declaration style of `defineProps` and `defineModel`
    * @see https://eslint.vuejs.org/rules/define-props-declaration.html
    */
   'vue/define-props-declaration'?: Linter.RuleEntry<VueDefinePropsDeclaration>
@@ -8279,7 +8289,7 @@ export interface RuleOptions {
    * require the registered component name to match the imported component name
    * @see https://eslint.vuejs.org/rules/match-component-import-name.html
    */
-  'vue/match-component-import-name'?: Linter.RuleEntry<[]>
+  'vue/match-component-import-name'?: Linter.RuleEntry<VueMatchComponentImportName>
   /**
    * enforce the maximum number of attributes per line
    * @see https://eslint.vuejs.org/rules/max-attributes-per-line.html
@@ -8435,6 +8445,11 @@ export interface RuleOptions {
    * @see https://eslint.vuejs.org/rules/no-deprecated-html-element-is.html
    */
   'vue/no-deprecated-html-element-is'?: Linter.RuleEntry<[]>
+  /**
+   * disallow using deprecated HTML elements
+   * @see https://eslint.vuejs.org/rules/no-deprecated-html-elements.html
+   */
+  'vue/no-deprecated-html-elements'?: Linter.RuleEntry<VueNoDeprecatedHtmlElements>
   /**
    * disallow using deprecated `inline-template` attribute (in Vue.js 3.0.0+)
    * @see https://eslint.vuejs.org/rules/no-deprecated-inline-template.html
@@ -9056,7 +9071,7 @@ export interface RuleOptions {
    * require a name property in Vue components
    * @see https://eslint.vuejs.org/rules/require-name-property.html
    */
-  'vue/require-name-property'?: Linter.RuleEntry<[]>
+  'vue/require-name-property'?: Linter.RuleEntry<VueRequireNameProperty>
   /**
    * require props to have a comment
    * @see https://eslint.vuejs.org/rules/require-prop-comment.html
@@ -12189,7 +12204,7 @@ type ArrowSpacing = []|[{
 // ----- better-tailwindcss/enforce-canonical-classes -----
 type BetterTailwindcssEnforceCanonicalClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -12437,7 +12452,258 @@ type BetterTailwindcssEnforceCanonicalClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -12522,7 +12788,7 @@ type BetterTailwindcssEnforceCanonicalClasses = []|[{
 // ----- better-tailwindcss/enforce-consistent-class-order -----
 type BetterTailwindcssEnforceConsistentClassOrder = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -12770,7 +13036,258 @@ type BetterTailwindcssEnforceConsistentClassOrder = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -12859,7 +13376,7 @@ type BetterTailwindcssEnforceConsistentClassOrder = []|[{
 // ----- better-tailwindcss/enforce-consistent-important-position -----
 type BetterTailwindcssEnforceConsistentImportantPosition = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -13107,7 +13624,258 @@ type BetterTailwindcssEnforceConsistentImportantPosition = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -13188,7 +13956,7 @@ type BetterTailwindcssEnforceConsistentImportantPosition = []|[{
 // ----- better-tailwindcss/enforce-consistent-line-wrapping -----
 type BetterTailwindcssEnforceConsistentLineWrapping = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -13436,7 +14204,258 @@ type BetterTailwindcssEnforceConsistentLineWrapping = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -13533,7 +14552,7 @@ type BetterTailwindcssEnforceConsistentLineWrapping = []|[{
 // ----- better-tailwindcss/enforce-consistent-variable-syntax -----
 type BetterTailwindcssEnforceConsistentVariableSyntax = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -13781,7 +14800,258 @@ type BetterTailwindcssEnforceConsistentVariableSyntax = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -13862,7 +15132,7 @@ type BetterTailwindcssEnforceConsistentVariableSyntax = []|[{
 // ----- better-tailwindcss/enforce-consistent-variant-order -----
 type BetterTailwindcssEnforceConsistentVariantOrder = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -14110,7 +15380,258 @@ type BetterTailwindcssEnforceConsistentVariantOrder = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -14189,7 +15710,7 @@ type BetterTailwindcssEnforceConsistentVariantOrder = []|[{
 // ----- better-tailwindcss/enforce-logical-properties -----
 type BetterTailwindcssEnforceLogicalProperties = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -14437,7 +15958,258 @@ type BetterTailwindcssEnforceLogicalProperties = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -14518,7 +16290,7 @@ type BetterTailwindcssEnforceLogicalProperties = []|[{
 // ----- better-tailwindcss/enforce-shorthand-classes -----
 type BetterTailwindcssEnforceShorthandClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -14766,7 +16538,258 @@ type BetterTailwindcssEnforceShorthandClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -14845,7 +16868,7 @@ type BetterTailwindcssEnforceShorthandClasses = []|[{
 // ----- better-tailwindcss/no-concatenated-classes -----
 type BetterTailwindcssNoConcatenatedClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -15093,7 +17116,258 @@ type BetterTailwindcssNoConcatenatedClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -15172,7 +17446,7 @@ type BetterTailwindcssNoConcatenatedClasses = []|[{
 // ----- better-tailwindcss/no-conflicting-classes -----
 type BetterTailwindcssNoConflictingClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -15420,7 +17694,258 @@ type BetterTailwindcssNoConflictingClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -15499,7 +18024,7 @@ type BetterTailwindcssNoConflictingClasses = []|[{
 // ----- better-tailwindcss/no-deprecated-classes -----
 type BetterTailwindcssNoDeprecatedClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -15747,7 +18272,258 @@ type BetterTailwindcssNoDeprecatedClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -15826,7 +18602,7 @@ type BetterTailwindcssNoDeprecatedClasses = []|[{
 // ----- better-tailwindcss/no-duplicate-classes -----
 type BetterTailwindcssNoDuplicateClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -16074,7 +18850,258 @@ type BetterTailwindcssNoDuplicateClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -16153,7 +19180,7 @@ type BetterTailwindcssNoDuplicateClasses = []|[{
 // ----- better-tailwindcss/no-restricted-classes -----
 type BetterTailwindcssNoRestrictedClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -16401,7 +19428,258 @@ type BetterTailwindcssNoRestrictedClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -16488,7 +19766,7 @@ type BetterTailwindcssNoRestrictedClasses = []|[{
 // ----- better-tailwindcss/no-unknown-classes -----
 type BetterTailwindcssNoUnknownClasses = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -16736,7 +20014,258 @@ type BetterTailwindcssNoUnknownClasses = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -16817,7 +20346,7 @@ type BetterTailwindcssNoUnknownClasses = []|[{
 // ----- better-tailwindcss/no-unnecessary-whitespace -----
 type BetterTailwindcssNoUnnecessaryWhitespace = []|[{
   
-  selectors?: ({
+  selectors?: (({
     
     kind: "attribute"
     
@@ -17065,7 +20594,258 @@ type BetterTailwindcssNoUnnecessaryWhitespace = []|[{
     })[]
     
     name: string
-  })[]
+  })[] | {
+    
+    extends: ({
+      
+      kind: "attribute"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    } | ({
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    } | {
+      
+      callTarget?: ("all" | "first" | "last" | number)
+      
+      kind: "callee"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+      
+      targetArgument?: ("all" | "first" | "last" | number)
+      
+      targetCall?: ("all" | "first" | "last" | number)
+    }) | ({
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+      
+      path?: string
+    } | {
+      
+      kind: "tag"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name?: string
+      
+      path: string
+    }) | {
+      
+      kind: "variable"
+      
+      match?: ({
+        
+        type: "strings"
+      } | {
+        
+        path?: string
+        
+        type: "objectKeys"
+      } | {
+        
+        path?: string
+        
+        type: "objectValues"
+      } | {
+        
+        match: ({
+          
+          type: "strings"
+        } | {
+          
+          path?: string
+          
+          type: "objectKeys"
+        } | {
+          
+          path?: string
+          
+          type: "objectValues"
+        })[]
+        
+        type: "anonymousFunctionReturn"
+      })[]
+      
+      name: string
+    })[]
+  })
   
   callees?: ([string, ({
     
@@ -17357,7 +21137,7 @@ type ImportXAvoidNamespaceImport = []|[{
   allowList?: string[]
 }]
 // ----- import-x/consistent-type-specifier-style -----
-type ImportXConsistentTypeSpecifierStyle = []|[("prefer-top-level" | "prefer-inline")]
+type ImportXConsistentTypeSpecifierStyle = []|[("prefer-top-level" | "prefer-inline" | "prefer-top-level-if-only-type-imports" | "top-level" | "inline")]
 // ----- import-x/dynamic-import-chunkname -----
 type ImportXDynamicImportChunkname = []|[{
   importFunctions?: string[]
@@ -17477,10 +21257,13 @@ type ImportXNoCycle = []|[{
   ignoreExternal?: boolean
   
   allowUnsafeDynamicCyclicDependency?: boolean
+  
+  includeTypes?: boolean
 }]
 // ----- import-x/no-duplicates -----
 type ImportXNoDuplicates = []|[{
   considerQueryString?: boolean
+  considerReexports?: boolean
   "prefer-inline"?: boolean
   whitelist?: string[][]
 }]
@@ -17498,6 +21281,9 @@ type ImportXNoExtraneousDependencies = []|[{
   includeInternal?: boolean
   includeTypes?: boolean
   whitelist?: unknown[]
+  transitiveDependencies?: {
+    [k: string]: string[] | undefined
+  }
 }]
 // ----- import-x/no-import-module-exports -----
 type ImportXNoImportModuleExports = []|[{
@@ -17540,6 +21326,8 @@ type ImportXNoRelativeParentImports = []|[{
   }), ...((string | {
     [k: string]: unknown | undefined
   }))[]]
+  maxLevels?: number
+  ignorePrivateImports?: boolean
 }]
 // ----- import-x/no-rename-default -----
 type ImportXNoRenameDefault = []|[{
@@ -17563,6 +21351,11 @@ type ImportXNoRestrictedPaths = []|[{
   })[]]
   basePath?: string
 }]
+// ----- import-x/no-self-package-import -----
+type ImportXNoSelfPackageImport = []|[{
+  allowInFiles?: string[]
+  ignoreTypeImports?: boolean
+}]
 // ----- import-x/no-unassigned-import -----
 type ImportXNoUnassignedImport = []|[{
   devDependencies?: (boolean | unknown[])
@@ -17583,6 +21376,7 @@ type ImportXNoUnresolved = []|[{
   }))[]]
   caseSensitive?: boolean
   caseSensitiveStrict?: boolean
+  includeTypes?: boolean
 }]
 // ----- import-x/no-unused-modules -----
 type ImportXNoUnusedModules = []|[({
@@ -19350,6 +23144,21 @@ type PackageJsonNoEmptyFields = []|[{
 type PackageJsonNoLocalDependencies = []|[{
   
   ignorePrivate?: boolean
+}]
+// ----- package-json/no-nonportable-scripts -----
+type PackageJsonNoNonportableScripts = []|[{
+  
+  ignoreCommands?: string[]
+  
+  ignoreScriptPatterns?: string[]
+  
+  ignoreScripts?: string[]
+  
+  platforms?: [("darwin" | "linux" | "win32"), ...(("darwin" | "linux" | "win32"))[]]
+  
+  runner?: (("aube" | "node" | "npm" | "pnpm" | "pnpm-10" | "upm" | "yarn" | "yarn-classic") | [("aube" | "node" | "npm" | "pnpm" | "pnpm-10" | "upm" | "yarn" | "yarn-classic"), ...(("aube" | "node" | "npm" | "pnpm" | "pnpm-10" | "upm" | "yarn" | "yarn-classic"))[]])
+  
+  shellEmulator?: boolean
 }]
 // ----- package-json/order-properties -----
 type PackageJsonOrderProperties = []|[{
@@ -22816,6 +26625,10 @@ type VueMatchComponentFileName = []|[{
   extensions?: string[]
   shouldMatchCase?: boolean
 }]
+// ----- vue/match-component-import-name -----
+type VueMatchComponentImportName = []|[{
+  ignoreConflictingNames?: boolean
+}]
 // ----- vue/max-attributes-per-line -----
 type VueMaxAttributesPerLine = []|[{
   singleline?: (number | {
@@ -22935,6 +26748,7 @@ type VueMultilineHtmlElementContentNewline = []|[{
   ignoreWhenEmpty?: boolean
   ignores?: string[]
   allowEmptyLines?: boolean
+  ignoreComments?: boolean
 }]
 // ----- vue/multiline-ternary -----
 type VueMultilineTernary = []|[("always" | "always-multiline" | "never")]|[("always" | "always-multiline" | "never"), {
@@ -22975,6 +26789,10 @@ type VueNoConsole = []|[{
 // ----- vue/no-constant-condition -----
 type VueNoConstantCondition = []|[{
   checkLoops?: ("all" | "allExceptWhileTrue" | "none" | true | false)
+}]
+// ----- vue/no-deprecated-html-elements -----
+type VueNoDeprecatedHtmlElements = []|[{
+  ignores?: string[]
 }]
 // ----- vue/no-deprecated-model-definition -----
 type VueNoDeprecatedModelDefinition = []|[{
@@ -23357,6 +27175,7 @@ type VuePaddingLineBetweenTags = []|[{
   blankLine: ("always" | "never" | "consistent")
   prev: string
   next: string
+  betweenConditionalTags?: boolean
 }[]]
 // ----- vue/padding-lines-in-component-definition -----
 type VuePaddingLinesInComponentDefinition = []|[(("always" | "never") | {
@@ -23400,6 +27219,10 @@ type VueRequireMacroVariableName = []|[{
   useSlots?: string
   useAttrs?: string
 }]
+// ----- vue/require-name-property -----
+type VueRequireNameProperty = []|[{
+  checkScriptSetup?: boolean
+}]
 // ----- vue/require-prop-comment -----
 type VueRequirePropComment = []|[{
   type?: ("JSDoc" | "line" | "block" | "any")
@@ -23432,6 +27255,7 @@ type VueSinglelineHtmlElementContentNewline = []|[{
   ignoreWhenEmpty?: boolean
   ignores?: string[]
   externalIgnores?: string[]
+  ignoreComments?: boolean
 }]
 // ----- vue/slot-name-casing -----
 type VueSlotNameCasing = []|[("camelCase" | "kebab-case" | "singleword")]
@@ -23483,7 +27307,7 @@ type VueVOnEventHyphenation = []|[("always" | "never")]|[("always" | "never"), {
   ignoreTags?: string[]
 }]
 // ----- vue/v-on-handler-style -----
-type VueVOnHandlerStyle = []|[(("inline" | "inline-function") | ["method", ("inline" | "inline-function")])]|[(("inline" | "inline-function") | ["method", ("inline" | "inline-function")]), {
+type VueVOnHandlerStyle = []|[(("inline" | "inline-function") | [("method" | "inline"), ("inline" | "inline-function")])]|[(("inline" | "inline-function") | [("method" | "inline"), ("inline" | "inline-function")]), {
   ignoreIncludesComment?: boolean
 }]
 // ----- vue/v-on-style -----

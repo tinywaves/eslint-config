@@ -43,7 +43,7 @@ Rows marked as `Planned` are not wired into the current published config yet.
 
 ## Requirements
 
-- Node.js `^22.23.1 || >=24`
+- Node.js `^22.23.1 || >=24.15.0`
 - ESLint `^10.5.0`
 - ESM package consumption
 

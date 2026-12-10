@@ -53,7 +53,7 @@ export function defineConfig(options: Options = {}): Linter.Config[] {
     {
       settings: {
         node: {
-          version: '^22.23.1 || >=24',
+          version: '^22.23.1 || >=24.15.0',
         },
       },
     },

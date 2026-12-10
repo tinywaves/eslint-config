@@ -15,7 +15,7 @@ export function unocss(options: IUnocssConfigsOptions = {}): Linter.Config[] {
 
   return [
     {
-      ...configUnocss as unknown as Linter.Config,
+      ...(configUnocss as unknown as Linter.Config),
       name: `${RULE_PREFIX}/unocss/shared`,
       files: GLOB_SRC,
     },

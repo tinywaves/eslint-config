@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 // @ts-ignore
 import pluginFormat from 'eslint-plugin-format';
 import {
@@ -15,6 +16,8 @@ import { parserPlain } from '../utils';
 import type { Linter } from 'eslint';
 import type { IFormatConfigsOptions } from '../types';
 import type { VendoredPrettierOptions, VendoredPrettierRuleOptions } from '../types/prettier';
+
+const prettierXmlPlugin = fileURLToPath(import.meta.resolve('@prettier/plugin-xml'));
 
 const mergePrettierOptions = (
   options: VendoredPrettierOptions,
@@ -179,7 +182,7 @@ export function format(options: IFormatConfigsOptions = {}): Linter.Config[] {
             },
             {
               parser: 'xml',
-              plugins: ['@prettier/plugin-xml'],
+              plugins: [prettierXmlPlugin],
             },
           ),
         ],
@@ -204,7 +207,7 @@ export function format(options: IFormatConfigsOptions = {}): Linter.Config[] {
             },
             {
               parser: 'xml',
-              plugins: ['@prettier/plugin-xml'],
+              plugins: [prettierXmlPlugin],
             },
           ),
         ],

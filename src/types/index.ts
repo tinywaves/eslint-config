@@ -128,6 +128,6 @@ export interface ICliOptions {
 
 export type RuleLevel = 'off' | 'warn' | 'error' | 0 | 1 | 2;
 
-export type RuleConfig
-  = | RuleLevel
-    | [RuleLevel, Record<string, any>?];
+export type RuleConfig =
+  | RuleLevel
+  | [RuleLevel, Record<string, any>?];
