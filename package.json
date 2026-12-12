@@ -70,7 +70,7 @@
   "dependencies": {
     "@clack/prompts": "^1.9.0",
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
-    "@eslint-react/eslint-plugin": "^5.30.8",
+    "@eslint-react/eslint-plugin": "^5.30.9",
     "@eslint/js": "^10.0.1",
     "@manypkg/get-packages": "^3.1.0",
     "@prettier/plugin-xml": "^3.4.2",
@@ -106,7 +106,7 @@
   },
   "devDependencies": {
     "@eslint/config-inspector": "^3.5.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript-eslint/types": "^8.75.0",
     "bumpp": "^12.3.0",
     "bundle-require": "^5.1.0",
@@ -116,7 +116,7 @@
     "lint-staged": "^17.7.0",
     "simple-git-hooks": "^2.14.0",
     "tailwindcss": "^4.3.5",
-    "tsdown": "^0.23.9",
+    "tsdown": "^0.23.10",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
